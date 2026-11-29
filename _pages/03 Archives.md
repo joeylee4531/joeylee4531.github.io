@@ -6,6 +6,11 @@ title: Archives
 archive: true
 permalink: /archives/
 entries:
+  - date: 2026-11-29
+    summary: '[Black Hat USA 2025] 피싱 교육은 정말 효과가 있을까?'
+    content: >-
+      피싱 교육의 효과를 검증한 무작위 대조실험을 보고 클릭률과 교육 참여도, 발표 마지막의 요약과 권고를 정리했습니다.
+      [컨퍼런스 리뷰 읽기](/phishing-training-review/)
   - date: 2026-11-27
     summary: 'IDS와 IPS는 어떻게 다를까?'
     content: >-
@@ -77,3 +82,4 @@ entries:
       공부한 내용을 차근차근 기록하고 나누기 위해 블로그를 시작했습니다. 앞으로 개발과 보안 공부를 이어가며 새롭게 배운 내용과 경험을 이곳에 꾸준히 정리해 나가겠습니다.
 ---
 {% include archive-timeline.html %}
+
