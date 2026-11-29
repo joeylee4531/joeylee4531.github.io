@@ -5,6 +5,10 @@ description: "X에서 발견한 보안 이슈를 링크와 한 줄 요약으로 
 hide_post_header: true
 permalink: /x-security-news/
 entries:
+  - date: 2026-11-29
+    summary: 한국도서관협회 회원 개인정보 3,283건 유출 추정
+    content: >-
+      한국도서관협회 홈페이지에서 외부의 불법 접근으로 회원 개인정보가 유출된 정황이 파악됐으며, 유출 규모는 3,283건으로 추정된다고 전해졌다. <a href="https://x.com/ngnicky/status/2126821953755554019" aria-label="보안재테크 X 게시물 보기" title="보안재테크 X 게시물 보기"><span aria-hidden="true">🔗</span></a>
   - date: 2026-11-27
     summary: CJ올리브영 해킹으로 개인정보·회원번호 유출
     content: >-
