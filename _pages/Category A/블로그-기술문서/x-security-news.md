@@ -5,6 +5,10 @@ description: "X에서 발견한 보안 이슈를 링크와 한 줄 요약으로 
 hide_post_header: true
 permalink: /x-security-news/
 entries:
+  - date: 2026-11-30
+    summary: SAT 주관기관 칼리지보드 해킹으로 개인정보 유출
+    content: >-
+      SAT 주관기관 칼리지보드가 신규 계정 생성과 대학 학비 재정지원 신청에 쓰이는 시스템의 침입 사실을 확인했으며, 일부 이용자의 개인정보가 유출된 것으로 보도됐다. <a href="https://x.com/ngnicky/status/2127177468822089757" aria-label="보안재테크 X 게시물 보기" title="보안재테크 X 게시물 보기"><span aria-hidden="true">🔗</span></a>
   - date: 2026-11-29
     summary: 한국도서관협회 회원 개인정보 3,283건 유출 추정
     content: >-
