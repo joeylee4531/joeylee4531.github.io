@@ -6,6 +6,11 @@ title: Archives
 archive: true
 permalink: /archives/
 entries:
+  - date: 2026-11-30
+    summary: 'Vercel 사고에서 API 키는 어떻게 노출됐을까?'
+    content: >-
+      외부 앱 침해가 고객 환경 변수 노출로 이어진 과정과 Vercel의 대응을 살피고, 키 교체와 조회 권한을 정리했습니다.
+      [본문 읽기](/vercel-security-incident/)
   - date: 2026-11-29
     summary: '[Black Hat USA 2025] 피싱 교육은 정말 효과가 있을까?'
     content: >-
