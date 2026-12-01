@@ -5,6 +5,10 @@ description: "X에서 발견한 보안 이슈를 링크와 한 줄 요약으로 
 hide_post_header: true
 permalink: /x-security-news/
 entries:
+  - date: 2026-12-02
+    summary: GTA VI 스트리밍 앱 사칭해 정보탈취 악성코드 유포
+    content: >-
+      GTA VI를 PC에서 스트리밍할 수 있다고 속이는 가짜 앱 GTA6Cloud가 Windows 사용자를 대상으로 브라우저 비밀번호·세션 쿠키·암호화폐 지갑 정보 등을 수집하는 악성코드를 설치한다고 Cyber Security News가 전했다. <a href="https://x.com/The_Cyber_News/status/2127878907982397603" aria-label="Cyber Security News X 게시물 보기" title="Cyber Security News X 게시물 보기"><span aria-hidden="true">🔗</span></a>
   - date: 2026-12-01
     summary: Claude가 양자내성암호 기반 수학에 대한 새 양자 공격 발견
     content: >-
