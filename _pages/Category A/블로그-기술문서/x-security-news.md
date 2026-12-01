@@ -5,6 +5,10 @@ description: "X에서 발견한 보안 이슈를 링크와 한 줄 요약으로 
 hide_post_header: true
 permalink: /x-security-news/
 entries:
+  - date: 2026-12-01
+    summary: Claude가 양자내성암호 기반 수학에 대한 새 양자 공격 발견
+    content: >-
+      The Hacker News는 Anthropic의 미공개 Claude 모델이 ML-KEM·ML-DSA의 기반 수학에 대한 새로운 양자 공격을 발견했으며, 현재 실용적인 공격 위협은 없다고 전했다. <a href="https://x.com/TheHackersNews/status/2127591560510623791" aria-label="The Hacker News X 게시물 보기" title="The Hacker News X 게시물 보기"><span aria-hidden="true">🔗</span></a>
   - date: 2026-11-30
     summary: SAT 주관기관 칼리지보드 해킹으로 개인정보 유출
     content: >-
