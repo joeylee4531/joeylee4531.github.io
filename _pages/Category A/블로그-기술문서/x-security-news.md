@@ -5,6 +5,10 @@ description: "X에서 발견한 보안 이슈를 링크와 한 줄 요약으로 
 hide_post_header: true
 permalink: /x-security-news/
 entries:
+  - date: 2026-12-03
+    summary: NSA, 국가안보 시스템의 양자내성암호 전환 촉구
+    content: >-
+      The Hacker News는 AI 기업들이 일부 암호체계를 위협할 수 있는 발견을 비공개로 공유한 뒤 NSA가 미국 국가안보 시스템의 신속한 양자내성암호 전환을 촉구했으며, 영향받는 알고리즘은 공개되지 않았다고 전했다. <a href="https://x.com/TheHackersNews/status/2128385681928212705" aria-label="The Hacker News X 게시물 보기" title="The Hacker News X 게시물 보기"><span aria-hidden="true">🔗</span></a>
   - date: 2026-12-02
     summary: GTA VI 스트리밍 앱 사칭해 정보탈취 악성코드 유포
     content: >-
