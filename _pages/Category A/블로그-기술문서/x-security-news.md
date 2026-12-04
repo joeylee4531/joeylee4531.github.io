@@ -5,6 +5,10 @@ description: "X에서 발견한 보안 이슈를 링크와 한 줄 요약으로 
 hide_post_header: true
 permalink: /x-security-news/
 entries:
+  - date: 2026-12-04
+    summary: Microsoft 365 Copilot 제로클릭 정보 유출 취약점 3건 수정
+    content: >-
+      Cyber Security News는 수신자가 이메일을 열지 않아도 Copilot이 메일 속 악성 지시를 따라 기업 기밀을 외부로 보낼 수 있는 Microsoft 365 Copilot의 제로클릭 취약점 3건이 수정됐으며, 알려진 고객 피해는 없다고 전했다. <a href="https://x.com/The_Cyber_News/status/2128731025010569334" aria-label="Cyber Security News X 게시물 보기" title="Cyber Security News X 게시물 보기"><span aria-hidden="true">🔗</span></a>
   - date: 2026-12-03
     summary: NSA, 국가안보 시스템의 양자내성암호 전환 촉구
     content: >-
