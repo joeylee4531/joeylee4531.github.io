@@ -5,6 +5,10 @@ description: "X에서 발견한 보안 이슈를 링크와 한 줄 요약으로 
 hide_post_header: true
 permalink: /x-security-news/
 entries:
+  - date: 2026-12-05
+    summary: 국내 언론사 4곳에 iOS 18 구버전 노린 악성 스크립트 삽입
+    content: >-
+      국내 언론사 4곳의 홈페이지에 iOS 18 구버전 사용자를 겨냥한 악성 스크립트가 삽입됐다는 보도가 나왔으며, 보안재테크는 방문만으로 기기 권한이 탈취될 수 있다며 운영체제 업데이트를 당부했다. <a href="https://x.com/ngnicky/status/2129068615840489618" aria-label="보안재테크 X 게시물 보기" title="보안재테크 X 게시물 보기"><span aria-hidden="true">🔗</span></a>
   - date: 2026-12-04
     summary: Microsoft 365 Copilot 제로클릭 정보 유출 취약점 3건 수정
     content: >-
