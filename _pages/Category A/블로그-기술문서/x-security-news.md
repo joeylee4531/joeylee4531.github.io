@@ -5,6 +5,10 @@ description: "X에서 발견한 보안 이슈를 링크와 한 줄 요약으로 
 hide_post_header: true
 permalink: /x-security-news/
 entries:
+  - date: 2026-12-06
+    summary: OpenAI·Anthropic, 인터넷 암호체계의 약점 발견 확인
+    content: >-
+      Cyber Security News는 OpenAI와 Anthropic이 미공개 AI 모델을 시험하던 중 일부 인터넷 암호체계의 수학적 약점을 각각 발견했으며, 두 회사는 일반 이용자에게 즉각적인 위협이 없고 미국의 양자내성암호 표준에도 영향이 없다고 밝혔다고 전했다. <a href="https://x.com/The_Cyber_News/status/2129282109605077288" aria-label="Cyber Security News X 게시물 보기" title="Cyber Security News X 게시물 보기"><span aria-hidden="true">🔗</span></a>
   - date: 2026-12-05
     summary: 국내 언론사 4곳에 iOS 18 구버전 노린 악성 스크립트 삽입
     content: >-
