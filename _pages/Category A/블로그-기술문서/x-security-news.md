@@ -5,6 +5,10 @@ description: "X에서 발견한 보안 이슈를 링크와 한 줄 요약으로 
 hide_post_header: true
 permalink: /x-security-news/
 entries:
+  - date: 2026-12-07
+    summary: NHN클라우드, GPU 드라이버 취약점 악용 침해 확인
+    content: >-
+      NHN클라우드는 NVIDIA GPU 드라이버 취약점을 악용한 공격으로 클라우드 인프라에 악성코드가 설치됐으며, 일부 고객 인스턴스에서 외부 통신 흔적이 발견됐다고 밝혔다. <a href="https://x.com/ngnicky/status/2129716594565918876" aria-label="보안재테크 X 게시물 보기" title="보안재테크 X 게시물 보기"><span aria-hidden="true">🔗</span></a>
   - date: 2026-12-06
     summary: OpenAI·Anthropic, 인터넷 암호체계의 약점 발견 확인
     content: >-
