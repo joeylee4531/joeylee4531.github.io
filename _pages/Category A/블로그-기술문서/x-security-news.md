@@ -5,6 +5,10 @@ description: "X에서 발견한 보안 이슈를 링크와 한 줄 요약으로 
 hide_post_header: true
 permalink: /x-security-news/
 entries:
+  - date: 2026-12-08
+    summary: Microsoft Active Directory 권한 상승 취약점
+    content: >-
+      Cyber Security News는 Active Directory 도메인 서비스의 권한 상승 취약점(CVE-2026-118148)으로 SYSTEM 권한을 얻을 수 있으며, Microsoft가 11월 10일 보안 업데이트를 배포했다고 전했다. <a href="https://x.com/The_Cyber_News/status/2130049208325439780" aria-label="Cyber Security News X 게시물 보기"><span aria-hidden="true">🔗</span></a>
   - date: 2026-12-07
     summary: NHN클라우드, GPU 드라이버 취약점 악용 침해 확인
     content: >-
