@@ -5,6 +5,10 @@ description: "X에서 발견한 보안 이슈를 링크와 한 줄 요약으로 
 hide_post_header: true
 permalink: /x-security-news/
 entries:
+  - date: 2026-12-09
+    summary: Microsoft 보안 취약점 1,329건 수정
+    content: >-
+      The Hacker News는 Microsoft가 보안 취약점 1,329건을 수정했으며, 그중 Azure API Management와 Exchange Server의 취약점 2건은 실제 공격에 악용됐다고 전했다. <a href="https://x.com/TheHackersNews/status/2130551769596076145" aria-label="The Hacker News X 게시물 보기"><span aria-hidden="true">🔗</span></a>
   - date: 2026-12-08
     summary: Microsoft Active Directory 권한 상승 취약점
     content: >-
