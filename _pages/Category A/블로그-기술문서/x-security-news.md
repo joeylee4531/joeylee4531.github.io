@@ -5,6 +5,10 @@ description: "X에서 발견한 보안 이슈를 링크와 한 줄 요약으로 
 hide_post_header: true
 permalink: /x-security-news/
 entries:
+  - date: 2026-12-10
+    summary: 26년 된 glibc 권한 상승 취약점 공개
+    content: >-
+      The Hacker News는 2000년부터 존재한 glibc 취약점(CVE-2026-136270)으로 Ubuntu와 Debian에서 로컬 권한 상승이 가능하며, 보안 패치가 배포됐다고 전했다. <a href="https://x.com/TheHackersNews/status/2130677913846788350" aria-label="The Hacker News X 게시물 보기"><span aria-hidden="true">🔗</span></a>
   - date: 2026-12-09
     summary: Microsoft 보안 취약점 1,329건 수정
     content: >-
