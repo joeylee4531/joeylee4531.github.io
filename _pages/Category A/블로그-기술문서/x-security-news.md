@@ -5,6 +5,10 @@ description: "X에서 발견한 보안 이슈를 링크와 한 줄 요약으로 
 hide_post_header: true
 permalink: /x-security-news/
 entries:
+  - date: 2026-12-11
+    summary: Microsoft, 실제 공격에 악용된 IIS 취약점 긴급 패치
+    content: >-
+      The Hacker News는 Microsoft가 실제 공격에 악용된 IIS 원격 코드 실행 취약점(CVE-2026-105519)에 긴급 패치를 배포했으며, 미국 사이버보안·인프라보안국(CISA)은 연방기관에 12월 13일까지 패치를 적용하라고 지시했다고 전했다. <a href="https://x.com/TheHackersNews/status/2131254143155376570" aria-label="The Hacker News X 게시물 보기"><span aria-hidden="true">🔗</span></a>
   - date: 2026-12-10
     summary: 26년 된 glibc 권한 상승 취약점 공개
     content: >-
