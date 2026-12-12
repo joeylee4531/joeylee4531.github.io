@@ -5,6 +5,10 @@ description: "X에서 발견한 보안 이슈를 링크와 한 줄 요약으로 
 hide_post_header: true
 permalink: /x-security-news/
 entries:
+  - date: 2026-12-12
+    summary: GitHub, 내부 비공개 저장소 약 4,300개 유출 확인
+    content: >-
+      Cyber Security News는 GitHub가 2026년 5월 공격으로 내부 비공개 저장소 약 4,300개가 복제됐으며 일부 저장소에 고객 정보가 포함돼 있었다고 확인했다고 전했다. <a href="https://x.com/The_Cyber_News/status/2131420700456239283" aria-label="Cyber Security News X 게시물 보기"><span aria-hidden="true">🔗</span></a>
   - date: 2026-12-11
     summary: Microsoft, 실제 공격에 악용된 IIS 취약점 긴급 패치
     content: >-
