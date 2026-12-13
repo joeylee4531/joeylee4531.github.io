@@ -5,6 +5,10 @@ description: "X에서 발견한 보안 이슈를 링크와 한 줄 요약으로 
 hide_post_header: true
 permalink: /x-security-news/
 entries:
+  - date: 2026-12-13
+    summary: 삼성전자 클라우드 외주 협력사 경유 내부 파일 유출 보도
+    content: >-
+      Daily Dark Web은 IT조선 보도를 인용해 삼성전자의 클라우드 외주 협력사를 통해 오피스 문서 등 내부 업무 파일 수천 개가 유출됐다고 전했다. <a href="https://x.com/DailyDarkWeb/status/2131795212645146669" aria-label="Daily Dark Web X 게시물 보기"><span aria-hidden="true">🔗</span></a>
   - date: 2026-12-12
     summary: GitHub, 내부 비공개 저장소 약 4,300개 유출 확인
     content: >-
