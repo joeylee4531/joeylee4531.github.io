@@ -5,6 +5,10 @@ description: "X에서 발견한 보안 이슈를 링크와 한 줄 요약으로 
 hide_post_header: true
 permalink: /x-security-news/
 entries:
+  - date: 2026-12-14
+    summary: Microsoft Azure 스토리지 장애로 전 세계 37개 리전 영향
+    content: >-
+      International Cyber Digest는 서버 소프트웨어 오류로 Azure 스토리지가 전 세계 37개 리전에서 장애를 겪었으며, 가상 머신과 Key Vault, SQL 데이터베이스, 웹 앱에도 영향이 있었다고 전했다. <a href="https://x.com/IntCyberDigest/status/2132253513317044322" aria-label="International Cyber Digest X 게시물 보기"><span aria-hidden="true">🔗</span></a>
   - date: 2026-12-13
     summary: 삼성전자 클라우드 외주 협력사 경유 내부 파일 유출 보도
     content: >-
