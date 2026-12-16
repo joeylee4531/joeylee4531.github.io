@@ -5,6 +5,10 @@ description: "X에서 발견한 보안 이슈를 링크와 한 줄 요약으로 
 hide_post_header: true
 permalink: /x-security-news/
 entries:
+  - date: 2026-12-17
+    summary: Julia 개발 프로젝트 CI 시스템 재침해
+    content: >-
+      The Hacker News는 Julia 프로그래밍 언어 프로젝트의 지속적 통합(CI) 시스템이 올해 두 번째로 침해돼 AWS 키와 PyPI 패키지 게시 토큰 등 인증 정보가 유출됐다고 전했다. <a href="https://x.com/TheHackersNews/status/2133245458743238862" aria-label="The Hacker News X 게시물 보기"><span aria-hidden="true">🔗</span></a>
   - date: 2026-12-16
     summary: Oracle Database, 24년간 발견되지 않은 취약점 패치
     content: >-
