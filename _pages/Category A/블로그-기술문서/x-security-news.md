@@ -5,6 +5,14 @@ description: "X에서 발견한 보안 이슈를 링크와 한 줄 요약으로 
 hide_post_header: true
 permalink: /x-security-news/
 entries:
+  - date: 2026-12-16
+    summary: Oracle Database, 24년간 발견되지 않은 취약점 패치
+    content: >-
+      The Hacker News는 Oracle이 24년간 발견되지 않은 Oracle Database 원격 명령 실행 취약점(CVE-2026-127507, CVSS 9.8)을 패치했다고 전했다. <a href="https://x.com/TheHackersNews/status/2133087063637438650" aria-label="The Hacker News X 게시물 보기"><span aria-hidden="true">🔗</span></a>
+  - date: 2026-12-15
+    summary: NASA 등 미국 정부 기관 서버 침해 보도
+    content: >-
+      Cyber Security News는 공격자들이 AI 도구를 사용해 Microsoft IIS 취약점을 악용하고 NASA와 미국 에너지부 관련 시스템을 포함한 정부 서버 수십 대에 침입했다고 보도했다. <a href="https://x.com/The_Cyber_News/status/2132543649116561790" aria-label="Cyber Security News X 게시물 보기"><span aria-hidden="true">🔗</span></a>
   - date: 2026-12-14
     summary: Microsoft Azure 스토리지 장애로 전 세계 37개 리전 영향
     content: >-
