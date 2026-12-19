@@ -5,6 +5,14 @@ description: "X에서 발견한 보안 이슈를 링크와 한 줄 요약으로 
 hide_post_header: true
 permalink: /x-security-news/
 entries:
+  - date: 2026-12-19
+    summary: Azure 스토리지 장애 원인, Microsoft 자체 보안 점검 중 드러난 소프트웨어 결함
+    content: >-
+      Microsoft는 예비 조사 결과 12월 13~14일 자체 보안 점검 중 소프트웨어 결함으로 일부 Azure 스토리지 서버가 요청 처리를 멈췄으며, 악의적 활동이나 무단 접근의 증거는 발견하지 못했다고 밝혔다. <a href="https://x.com/The_Cyber_News/status/2134123445965529318" aria-label="Cyber Security News X 게시물 보기"><span aria-hidden="true">🔗</span></a>
+  - date: 2026-12-18
+    summary: Node.js 26의 JSON.parse()에서 원격 코드 실행 취약점 발견
+    content: >-
+      The Hacker News는 Node.js 26의 JSON.parse() 취약점(CVE-2026-143945, CVSS 9.8)으로 인증 없이 서버에서 코드를 실행할 수 있다며 26.15.1로 즉시 업데이트할 것을 권고했다. <a href="https://x.com/TheHackersNews/status/2133651071004520883" aria-label="The Hacker News X 게시물 보기"><span aria-hidden="true">🔗</span></a>
   - date: 2026-12-17
     summary: Julia 개발 프로젝트 CI 시스템 재침해
     content: >-
