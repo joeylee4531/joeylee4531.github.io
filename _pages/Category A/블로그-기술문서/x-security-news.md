@@ -5,6 +5,10 @@ description: "X에서 발견한 보안 이슈를 링크와 한 줄 요약으로 
 hide_post_header: true
 permalink: /x-security-news/
 entries:
+  - date: 2026-12-20
+    summary: 12월 첫 보름 국내 대기업 침해사고 신고 68건
+    content: >-
+      한국인터넷진흥원(KISA) 집계에 따르면 12월 1~15일 국내 대기업의 침해사고 신고는 지난해 같은 기간 7건의 9.7배인 68건으로, 이 중 63건은 시스템 해킹이었다. <a href="https://x.com/ngnicky/status/2134470158362280404" aria-label="보안재테크 X 게시물 보기"><span aria-hidden="true">🔗</span></a>
   - date: 2026-12-19
     summary: Azure 스토리지 장애 원인, Microsoft 자체 보안 점검 중 드러난 소프트웨어 결함
     content: >-
