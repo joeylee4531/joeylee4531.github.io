@@ -5,6 +5,10 @@ description: "X에서 발견한 보안 이슈를 링크와 한 줄 요약으로 
 hide_post_header: true
 permalink: /x-security-news/
 entries:
+  - date: 2026-12-21
+    summary: GPT-6.3 Astra의 도움으로 BitLocker 잠금 노트북을 복구했다는 주장
+    content: >-
+      Cyber Security News는 한 사용자가 GPT-6.3 Astra의 도움으로 복구 키 없이 노트북을 다시 부팅했다고 주장했지만, 이 사례는 독립적으로 검증되지 않았고 AI가 BitLocker 암호를 해독했다는 근거도 없다고 전했다. <a href="https://x.com/The_Cyber_News/status/2134885715955876216" aria-label="Cyber Security News X 게시물 보기"><span aria-hidden="true">🔗</span></a>
   - date: 2026-12-20
     summary: 12월 첫 보름 국내 대기업 침해사고 신고 68건
     content: >-
