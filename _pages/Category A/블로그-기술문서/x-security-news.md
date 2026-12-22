@@ -5,6 +5,10 @@ description: "X에서 발견한 보안 이슈를 링크와 한 줄 요약으로 
 hide_post_header: true
 permalink: /x-security-news/
 entries:
+  - date: 2026-12-22
+    summary: 애플, 표적 공격에 악용된 것으로 의심되는 아이폰 제로데이 취약점 수정
+    content: >-
+      The Hacker News에 따르면 애플은 표적 공격에 악용됐을 가능성이 있는 아이폰 임의 코드 실행 취약점(CVE-2026-145459)을 iOS 27.3.1에서 수정했다. <a href="https://x.com/TheHackersNews/status/2135203837363531790" aria-label="The Hacker News X 게시물 보기"><span aria-hidden="true">🔗</span></a>
   - date: 2026-12-21
     summary: GPT-6.3 Astra의 도움으로 BitLocker 잠금 노트북을 복구했다는 주장
     content: >-
