@@ -6,6 +6,16 @@ title: Archives
 archive: true
 permalink: /archives/
 entries:
+  - date: 2026-12-23
+    summary: 'TanStack 공급망 공격, 공식 npm 패키지는 어떻게 침해됐을까?'
+    content: >-
+      CI/CD 자동화 과정에서 발생한 공급망 공격을 살펴보고 패키지 교체, 자격 증명 폐기와 최소 권한을 정리했습니다.
+      [본문 읽기](/tanstack-supply-chain-incident/)
+  - date: 2026-12-23
+    summary: 'Canvas 상담원이 문의를 열자 왜 학생 정보까지 위험해졌을까?'
+    content: >-
+      고객지원 문의에서 발생한 XSS와 토론 기능을 통한 재침해를 살펴보고 상담원 권한과 유사 기능 점검 방법을 정리했습니다.
+      [본문 읽기](/canvas-security-incident/)
   - date: 2026-11-30
     summary: 'Vercel 사고에서 API 키는 어떻게 노출됐을까?'
     content: >-
