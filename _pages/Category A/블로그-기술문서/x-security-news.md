@@ -5,6 +5,10 @@ description: "X에서 발견한 보안 이슈를 링크와 한 줄 요약으로 
 hide_post_header: true
 permalink: /x-security-news/
 entries:
+  - date: 2026-12-23
+    summary: W3C, 비밀번호 해시 유출로 모든 계정 비밀번호 초기화
+    content: >-
+      The Hacker News에 따르면 공격자가 HTML 검증 도구의 취약점(CVSS 9.8)을 악용해 W3C 내부망에 32시간 동안 머물며 비밀번호 해시를 탈취하자 W3C는 모든 계정의 비밀번호를 초기화했다. <a href="https://x.com/TheHackersNews/status/2135431097999876389" aria-label="The Hacker News X 게시물 보기"><span aria-hidden="true">🔗</span></a>
   - date: 2026-12-22
     summary: 애플, 표적 공격에 악용된 것으로 의심되는 아이폰 제로데이 취약점 수정
     content: >-
