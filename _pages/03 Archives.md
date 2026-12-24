@@ -6,6 +6,11 @@ title: Archives
 archive: true
 permalink: /archives/
 entries:
+  - date: 2026-12-24
+    summary: '카카오톡 오픈채팅 개인정보 유출 판결 — 새 채팅방만 보호하면 충분했을까?'
+    content: >-
+      오픈채팅 정보가 유출된 경위와 1심 판결을 살펴보고, 개인정보 보호법상 안전조치 의무와 기존 채팅방 보호에 필요한 점을 정리했습니다.
+      [본문 읽기](/kakao-openchat-privacy-ruling/)
   - date: 2026-12-23
     summary: 'TanStack 공급망 공격, 공식 npm 패키지는 어떻게 침해됐을까?'
     content: >-

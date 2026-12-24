@@ -5,6 +5,10 @@ description: "X에서 발견한 보안 이슈를 링크와 한 줄 요약으로 
 hide_post_header: true
 permalink: /x-security-news/
 entries:
+  - date: 2026-12-24
+    summary: AI 사이버 공격 우려에 종이 문서 수요 기대, 제록스 주가 급등
+    content: >-
+      Cyber Security News는 AI를 활용한 사이버 공격에 대한 우려로 종이 문서 수요가 늘 것이라는 기대 속에 제록스 주가가 급등했으며, 회사는 이와 관련한 주문 증가를 공개하지 않았다고 전했다. <a href="https://x.com/The_Cyber_News/status/2135958811643109830" aria-label="Cyber Security News X 게시물 보기"><span aria-hidden="true">🔗</span></a>
   - date: 2026-12-23
     summary: W3C, 비밀번호 해시 유출로 모든 계정 비밀번호 초기화
     content: >-
