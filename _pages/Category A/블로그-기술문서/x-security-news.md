@@ -5,6 +5,10 @@ description: "X에서 발견한 보안 이슈를 링크와 한 줄 요약으로 
 hide_post_header: true
 permalink: /x-security-news/
 entries:
+  - date: 2026-12-26
+    summary: 애플, 공용 와이파이에서 통신 가로채기 가능한 TLS 취약점 수정
+    content: >-
+      애플은 신뢰할 수 없는 네트워크에서 공격자가 아이폰이나 맥의 통신을 가로챌 수 있는 TLS 취약점(CVE-2026-114015)을 12월 21일 보안 업데이트로 수정했다. <a href="https://x.com/The_Cyber_News/status/2136668489658351903" aria-label="Cyber Security News X 게시물 보기"><span aria-hidden="true">🔗</span></a>
   - date: 2026-12-24
     summary: AI 사이버 공격 우려에 종이 문서 수요 기대, 제록스 주가 급등
     content: >-
